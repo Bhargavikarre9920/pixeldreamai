@@ -46,7 +46,7 @@ export default function Work({ onQuote }) {
               style={{ animationDelay: `${n * 0.05}s` }}
               className="group animate-rise overflow-hidden rounded-3xl border border-white/10 bg-white/[.045] text-left transition hover:-translate-y-1 hover:border-violet-400/50 hover:shadow-[0_20px_60px_rgba(90,70,220,.35)]"
             >
-              <div className="relative aspect-[4/3] overflow-hidden bg-[#0d0b22]">
+              <div className="relative aspect-[4/5] overflow-hidden bg-[#0d0b22]">
                 <img src={`/${w[3]}`} alt={`${w[1]} — ${w[2]}`} loading="lazy" className="h-full w-full object-cover transition duration-500 group-hover:scale-105" />
                 <span className="absolute left-3 top-3 rounded-full bg-black/60 px-3 py-1 text-[.68rem] uppercase tracking-widest backdrop-blur">
                   {CAT.find((c) => c[0] === w[0])[1]}

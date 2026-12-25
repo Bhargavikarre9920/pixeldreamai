@@ -11,13 +11,17 @@ export const CS={design:'Graphic Designing',web:'Website Designing',video:'AI Vi
 export const DL={design:['Concept and layout','Brand-consistent visuals','Files for print and social'],web:['Responsive layout','Clear messaging','Mobile, tablet and desktop'],video:['Concept and script','AI-powered video','Edit and social cuts'],social:['Content series','Post and story designs','A consistent look'],ads:['Campaign planning','Ad creatives','Audience focus']};
 export const WK=[
 ['video','Brand Intro Animation','AI video · 10s reel','assets/work/intro-poster.jpg','assets/work/intro.mp4'],
-['social','Brand Visibility','Social media post','assets/work/post-1.jpg'],
-['social','We Help Your Brand Grow','Services post','assets/work/post-2.jpg'],
-['social','Think Smarter, Go Digital','Social media post','assets/work/post-3.jpg'],
-['social','Reach More Customers','Services post','assets/work/post-4.jpg'],
-['social','Digital Marketing Solutions','Social media post','assets/work/post-5.jpg'],
-['social','Brand Up','Social media post','assets/work/post-6.jpg'],
-['design','Happy Diwali','Festival greeting','assets/work/diwali.jpg'],
-['design','AI Videos for Your Brand','Promo creative','assets/work/ai-video-promo.jpg']];
+['social','Grow Your Business','Services post','assets/work/post-01.jpg'],
+['social','We Help Your Brand Grow','Services post','assets/work/post-02.jpg'],
+['social','Think Smarter, Go Digital','Social media post','assets/work/post-03.jpg'],
+['social','Brand Without Social Media','Digital marketing post','assets/work/post-04.jpg'],
+['social','Reach More Customers','Services post','assets/work/post-05.jpg'],
+['social','We Help You Brand Up','Social media post','assets/work/post-06.jpg'],
+['social','Build Your Brand','Brand identity post','assets/work/post-07.jpg'],
+['social','Your Brand, The Right Direction','Brand awareness post','assets/work/post-08.jpg'],
+['social','Is Your Brand Different?','Brand positioning post','assets/work/post-09.jpg'],
+['social','I Need Vitamin Clients','Lead generation post','assets/work/post-10.jpg'],
+['social','We Make Your Brand Stronger','Services post','assets/work/post-11.jpg'],
+['social','Brand Without Digital Marketing','Digital marketing post','assets/work/post-12.jpg']];
 
 export const CONFIG={endpoint:'',instagram:'https://www.instagram.com/PixelDreamAi/'};
